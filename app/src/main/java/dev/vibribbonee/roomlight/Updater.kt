@@ -182,7 +182,7 @@ class Updater private constructor(private val context: Context) {
 
     companion object {
         private const val TAG = "Updater"
-        private const val REPO = "vibribbonee/roomlight-android"
+        private const val REPO = "oddgadgets/roomlight-android"
         private const val LATEST = "https://api.github.com/repos/$REPO/releases/latest"
         const val WEBSITE = "https://github.com/$REPO"
         private const val HALF_DAY = 12 * 3600_000L

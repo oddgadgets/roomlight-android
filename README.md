@@ -36,7 +36,7 @@ Android 10 or newer. **Room light** needs a light sensor.
 Android doesn't let apps change these settings, so this needs one command from a computer, once per install:
 
 1. On the phone, turn on USB debugging in Developer options, and connect it.
-2. Install the app from the [latest release](https://github.com/vibribbonee/roomlight-android/releases/latest).
+2. Install the app from the [latest release](https://github.com/oddgadgets/roomlight-android/releases/latest).
 3. Allow it to change the settings:
 
 ```bash
