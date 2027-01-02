@@ -2,6 +2,8 @@
 
 Switches your phone to the dark theme and slowly warms the screen, by the light in the room, by sunset, or at hours you pick.
 
+![A made-up evening: the screen warms over 45 minutes from sunset, and the dark theme comes on a little after the lamps go off](docs/evening.svg)
+
 The theme switching started as an Android port of [DarkModeBuddy](https://github.com/insidegui/DarkModeBuddy) for macOS by Guilherme Rambo.
 
 ## What it does
